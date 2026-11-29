@@ -1,5 +1,7 @@
 # ModelBeans
 
+[ModelBeans 0.2.0 pre-release for Windows and Linux](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
+
 
 [Download ModelBeans 0.1.99 directly](<https://github.com/modelbeans/modelbeans-releases/releases/download/v0.1.99/ModelBeans-0.1.99-win-x64.exe>) · [Release notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.1.99)
 **Run AI on your PC. Connect it to your tools.**
@@ -24,7 +26,7 @@ ModelBeans is developed and tested on Windows PCs with Intel and AMD integrated 
 | --- | --- |
 | Windows x64 + Intel integrated graphics | Supported; used for day-to-day development and testing |
 | Windows x64 + AMD integrated graphics | Supported; used for day-to-day development and testing |
-| Linux | Linux code is already in place; a release will follow validation on Linux hardware |
+| Linux | Ubuntu 24.04 x86_64 on Intel integrated graphics · [0.2.0 pre-release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) |
 | Discrete GPUs | Planned; support will be added after we obtain suitable hardware for integration and testing |
 
 Available inference backends and models still depend on the GPU model, drivers, model format, and available memory. Platform support does not mean every backend supports both hardware families.

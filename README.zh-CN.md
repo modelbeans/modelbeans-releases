@@ -1,5 +1,7 @@
 # ModelBeans
 
+[ModelBeans 0.2.0 预发布版（Windows 和 Linux）](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
+
 
 [直接下载 ModelBeans 0.1.99](<https://github.com/modelbeans/modelbeans-releases/releases/download/v0.1.99/ModelBeans-0.1.99-win-x64.exe>) · [版本说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.1.99)
 **在自己的电脑上运行 AI，也让常用工具用上它。**
@@ -24,7 +26,7 @@ ModelBeans 是在 Intel 和 AMD 集成显卡的 Windows 电脑上开发和测试
 | --- | --- |
 | Windows x64 + Intel 集成显卡 | 当前支持，日常开发与测试平台 |
 | Windows x64 + AMD 集成显卡 | 当前支持，日常开发与测试平台 |
-| Linux | 已有相关代码，完成 Linux 实机验证后推出版本 |
+| Linux | Ubuntu 24.04 x86_64、Intel 集成显卡 · [0.2.0 预发布版](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) |
 | 独立显卡 | 后续计划；取得相应硬件后，再进行适配和验证并添加支持 |
 
 具体可用的推理后端和模型仍取决于显卡型号、驱动、模型格式与可用内存；平台支持不代表每个后端都支持这两类硬件。

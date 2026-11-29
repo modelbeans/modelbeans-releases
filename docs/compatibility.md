@@ -2,7 +2,7 @@
 
 [简体中文](compatibility.zh-CN.md) · [Getting started](getting-started.md)
 
-ModelBeans is developed on Windows PCs with Intel and AMD integrated graphics. The first public preview ships a Windows x64 installer including RuntimeShare; models are downloaded separately. Linux implementation exists, with a release planned after hardware validation. Discrete GPU integration and testing are planned for later.
+ModelBeans is developed on Windows PCs with Intel and AMD integrated graphics. The first public preview ships a Windows x64 installer including RuntimeShare; models are downloaded separately. The [0.2.0 pre-release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) adds an amd64 Debian package and vLLM support on Linux. The hardware test platform was Ubuntu 24.04 on Intel integrated graphics. Discrete GPU integration and testing are planned for later.
 
 Results do not transfer automatically between GPUs, drivers, model architectures or quantizations. Final AMD / Strata hardware acceptance for this candidate is still pending. Reports identifying the exact device and model are welcome.
 

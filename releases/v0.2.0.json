@@ -1,0 +1,53 @@
+{
+  "schema": "modelbeans.public-release/v1",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "channel": "experimental",
+  "platforms": [
+    "Windows x64",
+    "Ubuntu 24.04 amd64"
+  ],
+  "application": {
+    "desktop_version": "0.2.0",
+    "source_commit": "e20b43497f9988449664ab9deb52246de1670044",
+    "source_dirty": false,
+    "service_source_sha256": {
+      "windows": "da3ea949b4e11ed3e31a2430fb4eddd1ab82d3a494cd0a53e138dabf30210d97",
+      "linux": "da3ea949b4e11ed3e31a2430fb4eddd1ab82d3a494cd0a53e138dabf30210d97"
+    }
+  },
+  "runtimeshare_included": true,
+  "runtimeshare_commit": "7ae57beaaffdbdc8c3a7ef95f02ffb1b5c088923",
+  "sdk_commit": "978cdd1e077c97e1ce0fb0f554069ff35c5867e9",
+  "build": "Desktop, application service and updated Strata worker built from main. Existing native runtime dependencies reused.",
+  "vllm": {
+    "platform": "Linux",
+    "managed_version": "0.34.0",
+    "dependencies": "On demand or user-provided compatible environment"
+  },
+  "signatures": {
+    "windows": "NotSigned",
+    "linux": "Unsigned Debian package"
+  },
+  "model_weights": "Download inference models separately. The Windows Strata runtime includes its optional experimental control vector.",
+  "artifacts": [
+    {
+      "name": "ModelBeans-0.2.0-win-x64.exe",
+      "size": 695953107,
+      "sha256": "bb4fbc77364ba6de62bfea2636c0a53c6615ac16e92fdef1292d8e58c6f958bf"
+    },
+    {
+      "name": "ModelBeans-0.2.0-linux-amd64.deb",
+      "size": 659731940,
+      "sha256": "21c6c2e526555fecf19fe4a6a2aa2a490f653e69e6221b7caa16356aed9e93f3"
+    },
+    {
+      "name": "ModelBeans-0.2.0-licenses.zip",
+      "size": 6350361,
+      "sha256": "d62427a7fa0e626e808e5dad1a85c3d86a658752a3b76c55dd7c7d20d8037018"
+    }
+  ],
+  "limitations": [
+    "Linux hardware acceptance used Ubuntu 24.04 x86_64 on Intel integrated graphics. This release build was not requalified across all GPU and model combinations."
+  ]
+}

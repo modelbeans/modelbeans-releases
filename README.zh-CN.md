@@ -1,9 +1,9 @@
 # ModelBeans
 
-[ModelBeans 0.2.0 预发布版（Windows 和 Linux）](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
+[ModelBeans 0.2.0 正式版（Windows 和 Linux）](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
 
 
-[直接下载 ModelBeans 0.1.99](<https://github.com/modelbeans/modelbeans-releases/releases/download/v0.1.99/ModelBeans-0.1.99-win-x64.exe>) · [版本说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.1.99)
+[直接下载 ModelBeans 0.2.0](<https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe>) · [版本说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
 **在自己的电脑上运行 AI，也让常用工具用上它。**
 
 [English](README.md) · [快速上手](docs/getting-started.zh-CN.md) · [嵌入你的应用](docs/embedding.zh-CN.md) · [反馈问题](https://github.com/modelbeans/modelbeans-releases/issues)
@@ -16,7 +16,7 @@ ModelBeans 是一个个人业余项目。我和 GPT、Claude 一起，一点点�
 
 ModelBeans 也内置了一个智能体。我会持续打磨它，让它与本地模型平台一起成长，逐步把模型管理、多种推理后端、资源感知和性能评测这些平台能力，转化为完成实际任务的优势。我希望它越来越懂得如何用好用户电脑上的模型和资源，成长为一个有自己特色、能帮上忙的智能体。
 
-> **ModelBeans 0.1.99 · Windows x64 正式发布版。** [直接下载 ModelBeans 0.1.99](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.1.99/ModelBeans-0.1.99-win-x64.exe) · [版本说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.1.99) · [兼容范围与已知限制](docs/compatibility.zh-CN.md)。完整安装包包含 RuntimeShare，模型另行下载。现阶段不公开产品实现源码。
+> **ModelBeans 0.2.0 · Windows 和 Linux 正式版。** [直接下载 ModelBeans 0.2.0](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe) · [版本说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) · [兼容范围与已知限制](docs/compatibility.zh-CN.md)。完整安装包包含 RuntimeShare，模型另行下载。现阶段不公开产品实现源码。
 
 ## 操作系统与硬件支持
 
@@ -26,7 +26,7 @@ ModelBeans 是在 Intel 和 AMD 集成显卡的 Windows 电脑上开发和测试
 | --- | --- |
 | Windows x64 + Intel 集成显卡 | 当前支持，日常开发与测试平台 |
 | Windows x64 + AMD 集成显卡 | 当前支持，日常开发与测试平台 |
-| Linux | Ubuntu 24.04 x86_64、Intel 集成显卡 · [0.2.0 预发布版](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) |
+| Linux | Ubuntu 24.04 x86_64、Intel 集成显卡 · [0.2.0 正式版](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) |
 | 独立显卡 | 后续计划；取得相应硬件后，再进行适配和验证并添加支持 |
 
 具体可用的推理后端和模型仍取决于显卡型号、驱动、模型格式与可用内存；平台支持不代表每个后端都支持这两类硬件。
@@ -83,7 +83,7 @@ ModelBeans 是在 Intel 和 AMD 集成显卡的 Windows 电脑上开发和测试
 
 开始使用：
 
-1. 从 [直接下载](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.1.99/ModelBeans-0.1.99-win-x64.exe) 安装包，并查看[版本兼容说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.1.99)。
+1. 从 [直接下载](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe) 安装包，并查看[版本兼容说明](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)。
 2. 从模型市场下载一个适合本机内存的小模型，或导入已有模型。
 3. 加载模型，先完成一次简单对话。
 4. 需要接入其他工具时，启用 API 服务，复制服务地址、密钥和模型标识。

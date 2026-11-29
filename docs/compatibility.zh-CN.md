@@ -2,7 +2,7 @@
 
 [English](compatibility.md) · [快速上手](getting-started.zh-CN.md)
 
-ModelBeans 在 Intel 和 AMD 集成显卡 Windows 电脑上开发。首次公开预览提供 Windows x64 完整安装包，包含 RuntimeShare；模型需另行下载。[0.2.0 预发布版](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) 新增 Linux amd64 的 Debian 安装包和 vLLM 支持，实机测试平台为 Ubuntu 24.04 和 Intel 集成显卡。独立显卡适配与验证属于后续计划。
+ModelBeans 在 Intel 和 AMD 集成显卡 Windows 电脑上开发。首次公开预览提供 Windows x64 完整安装包，包含 RuntimeShare；模型需另行下载。[0.2.0 正式版](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) 新增 Linux amd64 的 Debian 安装包和 vLLM 支持，实机测试平台为 Ubuntu 24.04 和 Intel 集成显卡。独立显卡适配与验证属于后续计划。
 
 不同显卡、驱动、模型架构和量化格式不能互相替代验收。最新候选包的 AMD / Strata 实机复核仍待完成，欢迎提供具体设备和模型的运行反馈。
 

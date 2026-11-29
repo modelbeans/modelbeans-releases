@@ -2,24 +2,25 @@
   "schema": "modelbeans.public-release/v1",
   "version": "0.2.0",
   "tag": "v0.2.0",
-  "channel": "experimental",
+  "channel": "stable",
   "platforms": [
     "Windows x64",
     "Ubuntu 24.04 amd64"
   ],
   "application": {
     "desktop_version": "0.2.0",
-    "source_commit": "e20b43497f9988449664ab9deb52246de1670044",
-    "source_dirty": false,
+    "source_commit": "8d5315f248cececae58f4119b054af3c9c824fa6",
+    "source_dirty": true,
     "service_source_sha256": {
-      "windows": "da3ea949b4e11ed3e31a2430fb4eddd1ab82d3a494cd0a53e138dabf30210d97",
-      "linux": "da3ea949b4e11ed3e31a2430fb4eddd1ab82d3a494cd0a53e138dabf30210d97"
-    }
+      "windows": "e4b63795260a698670e99e78fe02229c61c14c5e84e38ffde577aada6feb45a3",
+      "linux": "e4b63795260a698670e99e78fe02229c61c14c5e84e38ffde577aada6feb45a3"
+    },
+    "embedded_base_commit": "e20b43497f9988449664ab9deb52246de1670044"
   },
   "runtimeshare_included": true,
-  "runtimeshare_commit": "7ae57beaaffdbdc8c3a7ef95f02ffb1b5c088923",
+  "runtimeshare_commit": "2288dd1bbf08aa9b1e46957e3f048772a24d8eb7",
   "sdk_commit": "978cdd1e077c97e1ce0fb0f554069ff35c5867e9",
-  "build": "Desktop, application service and updated Strata worker built from main. Existing native runtime dependencies reused.",
+  "build": "The installers were built before the tested source changes were committed. The services report the embedded base commit and shared source digest shown above. The Linux vLLM worker was rebuilt with the updated dependency recipe.",
   "vllm": {
     "platform": "Linux",
     "managed_version": "0.34.0",
@@ -33,13 +34,18 @@
   "artifacts": [
     {
       "name": "ModelBeans-0.2.0-win-x64.exe",
-      "size": 695953107,
-      "sha256": "bb4fbc77364ba6de62bfea2636c0a53c6615ac16e92fdef1292d8e58c6f958bf"
+      "size": 695965791,
+      "sha256": "fc94d041b34a6642ec7e6fb8dc308bd5542873e83c283fc5b6bc09b269502c8c"
     },
     {
       "name": "ModelBeans-0.2.0-linux-amd64.deb",
-      "size": 659731940,
-      "sha256": "21c6c2e526555fecf19fe4a6a2aa2a490f653e69e6221b7caa16356aed9e93f3"
+      "size": 659111592,
+      "sha256": "32b4b1fbd05e90c122aa5ba3dbd378afbadeb60e7a08e2e7aa8635f233efb226"
+    },
+    {
+      "name": "ModelBeans-0.2.0-linux-x86_64.AppImage",
+      "size": 773531343,
+      "sha256": "516a1936c0fe62d2d784c42148f724926b45591045558e057236c976e31435c9"
     },
     {
       "name": "ModelBeans-0.2.0-licenses.zip",

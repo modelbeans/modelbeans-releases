@@ -1,0 +1,25 @@
+ModelBeans and RuntimeShare — Noncommercial License 1.0
+ModelBeans 与 RuntimeShare 非商业许可 1.0
+
+Copyright 2026 BeansAI contributors
+
+中文
+
+1. 适用范围。本许可适用于从 0.2.3 起随附本许可的 ModelBeans 和 RuntimeShare 发行版中，权利人有权按本许可授权的自有部分（下称“软件”）。
+2. 非商业使用。您可以免费为个人非商业用途、学习、教学和非商业研究安装、运行和复制软件。非商业分享原版安装包时，须完整保留本许可、版权声明和第三方声明。
+3. 商业使用。任何商业使用均须事先向 ModelBeans 团队咨询并获得权利人或其授权代表的明确书面许可。商业使用包括将软件用于商业运营或营利性机构的内部业务、向客户提供服务、集成到商业产品或服务、付费托管、销售、商业预装或商业再分发。仅提交咨询、未获回复或下载安装均不构成许可。获准范围以书面许可为准。
+4. 其他许可。本许可不撤销或限制先前版本、另行授权的代码或组件已经授予的权利。独立 SDK、第三方引擎、库和模型权重遵循各自许可。保留的 MIT、Apache-2.0 等文本适用于其各自覆盖的部分。法律另有规定的权利不受影响。
+5. 其他条款。未明确授予的权利由权利人保留。本许可不授予商标权。在适用法律允许的范围内，软件按现状提供，不提供任何担保，权利人不对使用软件所造成的损失承担责任。
+
+English
+
+1. Scope. These terms apply to the first-party portions of ModelBeans and RuntimeShare that the rights holders are entitled to license under these terms, in releases from 0.2.3 onward distributed with this license (the “Software”).
+2. Noncommercial use. You may install, run and copy the Software free of charge for noncommercial personal use, study, teaching and noncommercial research. You may share the unmodified installer for noncommercial purposes with this license and all copyright and third-party notices intact.
+3. Commercial use. Before any commercial use, consult the ModelBeans team and obtain express written permission from the rights holder or its authorized representative. Commercial use includes business operations, internal business use by a for-profit organization, services for clients, integration into commercial products or services, paid hosting, sales, commercial preinstallation or commercial redistribution. An inquiry, silence, download or installation is not permission. The written permission determines the authorized scope.
+4. Other licenses. These terms do not revoke or restrict rights already granted for earlier releases or separately licensed code or components. Separately licensed SDKs, third-party engines, libraries and model weights retain their own terms. Included MIT, Apache-2.0 and other licenses apply to their respective portions. Statutory rights are unaffected.
+5. Other terms. All rights not expressly granted are reserved. No trademark rights are granted. To the extent permitted by applicable law, the Software is provided as is, without warranties, and the rights holders are not liable for losses arising from its use.
+
+商业许可咨询 / Commercial licensing inquiries:
+https://github.com/modelbeans/modelbeans-releases/issues/new?template=commercial-license.md
+GitHub Issues 公开可见，请勿填写隐私信息或商业秘密。
+GitHub issues are public. Do not include private information or trade secrets.

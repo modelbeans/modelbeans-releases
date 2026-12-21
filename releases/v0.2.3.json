@@ -1,0 +1,91 @@
+{
+  "schema": "modelbeans.public-release/v1",
+  "version": "0.2.3",
+  "tag": "v0.2.3",
+  "channel": "stable",
+  "platforms": [
+    "Windows x64",
+    "Linux x86_64 (Ubuntu 26.04.1)"
+  ],
+  "application": {
+    "desktop_version": "0.2.3",
+    "source_commit": "69212314fb212aaa152e2cebbd6bac16d6c3ae3c",
+    "source_dirty": false,
+    "service_source_sha256": {
+      "windows": "4590e5e0cbc817ba04071ed127ceda6da3483f2c911b2eeca1c4689bcd2cf092",
+      "linux": "4590e5e0cbc817ba04071ed127ceda6da3483f2c911b2eeca1c4689bcd2cf092"
+    },
+    "builds": {
+      "windows": {
+        "source_commit": "69212314fb212aaa152e2cebbd6bac16d6c3ae3c",
+        "source_dirty": false,
+        "shared_source_sha256": "4590e5e0cbc817ba04071ed127ceda6da3483f2c911b2eeca1c4689bcd2cf092"
+      },
+      "linux": {
+        "source_commit": "69212314fb212aaa152e2cebbd6bac16d6c3ae3c",
+        "source_dirty": false,
+        "shared_source_sha256": "4590e5e0cbc817ba04071ed127ceda6da3483f2c911b2eeca1c4689bcd2cf092"
+      }
+    }
+  },
+  "runtimeshare_included": true,
+  "runtimeshare_version": "0.2.3",
+  "runtimeshare_commit": "149e3c76280de202b3e6925c47dfec4bab21cd67",
+  "runtimeshare_dirty": false,
+  "sdk_commit": "f058d2b2be57e72ee933816a9d4a5f497f4bd194",
+  "license": {
+    "first_party": "ModelBeans and RuntimeShare Noncommercial License 1.0",
+    "terms_sha256": "cb7db11ae7d71149f40a645129a61e15a4b18b3f735c5effffa97eef63566d87",
+    "commercial_use": "Prior consultation and express written permission required.",
+    "third_party": "SDK, third-party components and models keep their own licenses."
+  },
+  "build": "Application and runtime built from clean revisions; pinned native dependencies retained. The public distribution tag identifies documentation, not implementation sources.",
+  "model_download": {
+    "included": false,
+    "variant": "qwen4-35b-a3b-bline-int4",
+    "files": 59,
+    "bytes": 45322484043,
+    "sources": [
+      "ModelScope",
+      "Hugging Face",
+      "HF-Mirror"
+    ],
+    "modelscope_repo": "beansai/Qwen4-35B-A3B-B-Line-int4",
+    "modelscope_revision": "5c5d31cdf3f4f664e41c6e67b7afa2f3e0053c08",
+    "hf_repo": "nxtlvltech/Qwen4-35B-A3B-B-Line-int4",
+    "hf_revision": "d22d73d8e36bb86eaa60c696c576925df694e557",
+    "draft_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "draft_modelscope_revision": "a8af1e1f097223bbf02d3153d1921ff43463fc82",
+    "draft_hf_revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+  },
+  "signatures": {
+    "windows": "NotSigned",
+    "linux": "Unsigned Debian package and AppImage"
+  },
+  "artifacts": [
+    {
+      "name": "ModelBeans-0.2.3-win-x64.exe",
+      "size": 987105217,
+      "sha256": "18a2b3c455a5152ef2338fce82ac0660163e1955d2ae6dd9082c1c62c98305be"
+    },
+    {
+      "name": "ModelBeans-0.2.3-linux-amd64.deb",
+      "size": 1289860152,
+      "sha256": "1ef3b2b0e32f3140370659c316cc15d1bb97533bbba983b20388ffa76692837c"
+    },
+    {
+      "name": "ModelBeans-0.2.3-linux-x86_64.AppImage",
+      "size": 1191455592,
+      "sha256": "05aef2c2982f05f04089b1515d0f833764b56bad1efbadffbe5c62d71001b032"
+    },
+    {
+      "name": "ModelBeans-0.2.3-licenses.zip",
+      "size": 7251505,
+      "sha256": "d7c104288bb99eb35fc1e3af8cea2c68b7de9bfc8fc4a639c94837baf7581970"
+    }
+  ],
+  "limitations": [
+    "Windows B-Line requires the Intel graphics driver and system Level Zero loader. Replace the shared runtime when upgrading from 0.2.2.",
+    "The Linux packages were checked on Ubuntu 26.04.1 x86_64. Bundled components reference glibc 2.43; compatibility with older distributions has not been verified."
+  ]
+}

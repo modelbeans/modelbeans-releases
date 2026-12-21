@@ -1,9 +1,11 @@
 # ModelBeans
 
-[ModelBeans 0.2.0 release for Windows and Linux](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
+[ModelBeans 0.2.3 release for Windows and Linux](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.3)
 
+[Windows x64](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.3/ModelBeans-0.2.3-win-x64.exe) · [Linux DEB](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.3/ModelBeans-0.2.3-linux-amd64.deb) · [Linux AppImage](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.3/ModelBeans-0.2.3-linux-x86_64.AppImage) · [Licensing](LICENSING.md)
 
-[Download ModelBeans 0.2.0 directly](<https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe>) · [Release notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0)
+**Upgrading from Windows 0.2.2?** Select Yes to replace Beans Runtime and apply the Intel B-Line fix. [Upgrade and download instructions](docs/getting-started.md#upgrading-from-windows-022-and-downloading-the-b-line-model)
+
 **Run AI on your PC. Connect it to your tools.**
 
 [简体中文](README.zh-CN.md) · [Getting started](docs/getting-started.md) · [Embed in your app](docs/embedding.md) · [Report an issue](https://github.com/modelbeans/modelbeans-releases/issues)
@@ -16,7 +18,7 @@ I want ModelBeans to bring these steps together in one platform and take care of
 
 ModelBeans also includes a built-in agent. I’ll keep improving it alongside the local model platform, gradually turning model management, multiple inference backends, resource awareness, and performance evaluation into practical advantages for getting tasks done. My hope is for it to become better at making use of the models and resources on your computer, and grow into a useful agent with a character of its own.
 
-> **ModelBeans 0.2.0 · Windows and Linux release.** [Download ModelBeans 0.2.0 directly](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe) · [Release notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) · [Compatibility and known limitations](docs/compatibility.md). RuntimeShare is included; models are downloaded separately. Product implementation source is not published at this stage.
+> **ModelBeans 0.2.3 · Windows and Linux release.** [Download ModelBeans 0.2.3 directly](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.3/ModelBeans-0.2.3-win-x64.exe) · [Release notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.3) · [Compatibility and known limitations](docs/compatibility.md). RuntimeShare is included; models are downloaded separately. Product implementation source is not published at this stage.
 
 ## Operating systems and hardware
 
@@ -26,7 +28,7 @@ ModelBeans is developed and tested on Windows PCs with Intel and AMD integrated 
 | --- | --- |
 | Windows x64 + Intel integrated graphics | Supported; used for day-to-day development and testing |
 | Windows x64 + AMD integrated graphics | Supported; used for day-to-day development and testing |
-| Linux | Ubuntu 24.04 x86_64 on Intel integrated graphics · [0.2.0 release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0) |
+| Linux | Ubuntu 26.04.1 x86_64 on Intel integrated graphics · [0.2.3 release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.3) |
 | Discrete GPUs | Planned; support will be added after we obtain suitable hardware for integration and testing |
 
 Available inference backends and models still depend on the GPU model, drivers, model format, and available memory. Platform support does not mean every backend supports both hardware families.
@@ -83,7 +85,7 @@ The ModelBeans desktop window does not need to stay open. Here, embedding means 
 
 To get started:
 
-1. Download a package for your system from [direct download](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.0/ModelBeans-0.2.0-win-x64.exe), then review the [release and compatibility notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.0).
+1. Download a package for your system from [direct download](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.3/ModelBeans-0.2.3-win-x64.exe), then review the [release and compatibility notes](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.3).
 2. Download a small model that fits your machine, or import one you already have.
 3. Load the model and try a short conversation.
 4. To connect another tool, enable the API service and copy its address, API key, and model identifier.
@@ -111,4 +113,4 @@ Thank you to the communities building the inference engines, models, tools, and 
 
 ## Licensing and redistribution
 
-Distribution is currently binary-only. RuntimeShare binaries use the standard Apache-2.0 license, permitting commercial use, embedding, and redistribution under its terms; implementation source is not included. ModelBeans and SDK artifacts retain their applicable MIT OR Apache-2.0 licensing. Third-party engines, libraries, and models have separate terms. Keep the licenses and NOTICE files supplied with the package, and refer to the license files for the specific release.
+From 0.2.3, commercial use of ModelBeans and RuntimeShare requires prior consultation and express written permission. See [the license](LICENSING.md). Earlier releases and separately licensed SDKs, third-party components and models retain their own terms.

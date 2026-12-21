@@ -1,4 +1,10 @@
-# 0.1.97 预览版：兼容范围与已知限制
+# 0.2.3 兼容范围与已知限制
+
+Windows x64 安装包和 Linux x86_64 的 DEB、AppImage 均含 RuntimeShare 0.2.3。Linux 构建环境为 Ubuntu 26.04.1，部分组件需要 glibc 2.43，旧发行版兼容性未验证。
+
+Windows 上 B-Line 依赖 Intel 显卡驱动提供的系统 Level Zero 加载器。从 0.2.2 升级时，请在安装器中选择升级/替换现有运行时。选用旧服务可能保留原问题。Qwen4-35B-A3B B-Line INT4 与 DFlash2 单独下载，合计约 45.32 GB。
+
+## 历史资料：0.1.97 预览版（不代表 0.2.3 组件版本）
 
 [English](compatibility.md) · [快速上手](getting-started.zh-CN.md)
 

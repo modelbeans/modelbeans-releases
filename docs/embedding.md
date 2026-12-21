@@ -79,4 +79,4 @@ During upgrades, replace the application and runtime while retaining your applic
 
 Ship the service, matching RuntimeShare, required libraries, licenses, and NOTICE files together, recording their version compatibility. Separately downloaded or bundled models retain their own license and access conditions.
 
-RuntimeShare's Apache-2.0 binary license permits embedding, commercial use, and redistribution under its terms. It does not replace third-party or model licenses. When the developer bundle is published, also validate against its compatibility matrix on your target hardware.
+From 0.2.3, commercial use of ModelBeans and RuntimeShare requires prior consultation and express written permission. See [the license](../LICENSING.md). Earlier releases and separately licensed SDKs, third-party components and models retain their own terms.

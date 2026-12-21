@@ -79,4 +79,4 @@ node ./examples/host.mjs C:/my-app/bundle/modelbeans-app-service.exe C:/my-app/b
 
 将服务、匹配的 RuntimeShare、所需依赖库、许可证和 NOTICE 一起交付，记录版本对应关系。模型另行下载或分发时，遵守其各自许可和访问条件。
 
-RuntimeShare 二进制的 Apache-2.0 许可允许遵照许可嵌入、商用与再分发；这不替代第三方组件和模型许可。正式开发包发布后，还应按其兼容清单在目标硬件上验证。
+自 0.2.3 起，商用 ModelBeans 或 RuntimeShare 须事先咨询并获得明确书面许可。详见[许可条款](../LICENSING.md)。旧版、单独授权的 SDK、第三方组件和模型保留各自许可。

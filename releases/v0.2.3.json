@@ -9,22 +9,22 @@
   ],
   "application": {
     "desktop_version": "0.2.3",
-    "source_commit": "b16947611b453e72b1e7225e7c40ce2246460479",
+    "source_commit": "3c023cbc0911fa8909b847ae92a18c6796af4e8f",
     "source_dirty": false,
     "service_source_sha256": {
-      "windows": "42ef4e8878f63448b22245d5bec2808fb6e0418e3459bc535d4ccfacbd5f4073",
-      "linux": "42ef4e8878f63448b22245d5bec2808fb6e0418e3459bc535d4ccfacbd5f4073"
+      "windows": "cf980de036d6690108f64b6b01a466ded9e1346bc251bfcb07faf14f338b86ee",
+      "linux": "cf980de036d6690108f64b6b01a466ded9e1346bc251bfcb07faf14f338b86ee"
     },
     "builds": {
       "windows": {
-        "source_commit": "b16947611b453e72b1e7225e7c40ce2246460479",
+        "source_commit": "3c023cbc0911fa8909b847ae92a18c6796af4e8f",
         "source_dirty": false,
-        "shared_source_sha256": "42ef4e8878f63448b22245d5bec2808fb6e0418e3459bc535d4ccfacbd5f4073"
+        "shared_source_sha256": "cf980de036d6690108f64b6b01a466ded9e1346bc251bfcb07faf14f338b86ee"
       },
       "linux": {
-        "source_commit": "b16947611b453e72b1e7225e7c40ce2246460479",
+        "source_commit": "3c023cbc0911fa8909b847ae92a18c6796af4e8f",
         "source_dirty": false,
-        "shared_source_sha256": "42ef4e8878f63448b22245d5bec2808fb6e0418e3459bc535d4ccfacbd5f4073"
+        "shared_source_sha256": "cf980de036d6690108f64b6b01a466ded9e1346bc251bfcb07faf14f338b86ee"
       }
     }
   },
@@ -65,18 +65,18 @@
   "artifacts": [
     {
       "name": "ModelBeans-0.2.3-win-x64.exe",
-      "size": 987108886,
-      "sha256": "5a4e2403a1cbecbb05c0478b33039bc9337bf0aa2a83f31a62f7a92c76d3b640"
+      "size": 987126879,
+      "sha256": "9b835c5dbee86ca993adcfc9ec3992bc5c7d8008097ffa7aa70e4b4bf61675bb"
     },
     {
       "name": "ModelBeans-0.2.3-linux-amd64.deb",
-      "size": 1290341748,
-      "sha256": "ea0ba579f519b566eca5fbf2191419ef2cf701c208e3930d2a5c3ba525913302"
+      "size": 1290344616,
+      "sha256": "6be48227d95b0d9cccdba084d4bdf8872078f81ea651d9928025e93501cc83cd"
     },
     {
       "name": "ModelBeans-0.2.3-linux-x86_64.AppImage",
-      "size": 1191932823,
-      "sha256": "925eebf1dbea31d6db2dd53a1ab51c4775830ccc2925f51dac1d8b0e54a46f68"
+      "size": 1191926365,
+      "sha256": "be671ecd2bf5361e075a15c5716819908b2a098ab6cddda2480aaf46fa489740"
     },
     {
       "name": "ModelBeans-0.2.3-licenses.zip",
@@ -89,22 +89,22 @@
     "The Linux packages were checked on Ubuntu 26.04.1 x86_64. Bundled components reference glibc 2.43; compatibility with older distributions has not been verified."
   ],
   "refresh": {
-    "previous_manifest_sha256": "f192a6b29abf7079a94b47c7008fb76e8f5129dfca6e724973339a32712b91db",
+    "previous_manifest_sha256": "8feb5541f5a0467e85282dbc29b64d0bb3b26c45ca8e18f081bd2e469670cf85",
     "previous_artifacts": [
       {
         "name": "ModelBeans-0.2.3-win-x64.exe",
-        "size": 987105217,
-        "sha256": "18a2b3c455a5152ef2338fce82ac0660163e1955d2ae6dd9082c1c62c98305be"
+        "size": 987108886,
+        "sha256": "5a4e2403a1cbecbb05c0478b33039bc9337bf0aa2a83f31a62f7a92c76d3b640"
       },
       {
         "name": "ModelBeans-0.2.3-linux-amd64.deb",
-        "size": 1289860152,
-        "sha256": "1ef3b2b0e32f3140370659c316cc15d1bb97533bbba983b20388ffa76692837c"
+        "size": 1290341748,
+        "sha256": "ea0ba579f519b566eca5fbf2191419ef2cf701c208e3930d2a5c3ba525913302"
       },
       {
         "name": "ModelBeans-0.2.3-linux-x86_64.AppImage",
-        "size": 1191455592,
-        "sha256": "05aef2c2982f05f04089b1515d0f833764b56bad1efbadffbe5c62d71001b032"
+        "size": 1191932823,
+        "sha256": "925eebf1dbea31d6db2dd53a1ab51c4775830ccc2925f51dac1d8b0e54a46f68"
       },
       {
         "name": "ModelBeans-0.2.3-licenses.zip",
@@ -112,6 +112,8 @@
         "sha256": "d7c104288bb99eb35fc1e3af8cea2c68b7de9bfc8fc4a639c94837baf7581970"
       }
     ],
-    "changes": "Rebuilt Windows and Linux installers with updated computer-use checks, agent delivery and B-Line prefill changes. The original distribution tag and release text are unchanged."
+    "changes": "Rebuilt Windows and Linux installers to verify keyboard-triggered canvas overlays, account for unscoped key results and preserve Chinese agent handoffs. RuntimeShare payloads are unchanged. The original distribution tag and release text are unchanged.",
+    "previous_source_commit": "b16947611b453e72b1e7225e7c40ce2246460479",
+    "previous_public_commit": "764639648bf26bac238fba661dad3ba03f2b1969"
   }
 }

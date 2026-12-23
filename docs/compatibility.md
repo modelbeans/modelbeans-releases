@@ -4,7 +4,7 @@ Windows x64, Linux x86_64 DEB and AppImage include RuntimeShare 0.2.4. Linux bui
 
 On Windows, B-Line uses the system Level Zero loader provided by the Intel graphics driver. When upgrading, replace the existing runtime. Older services may not support the new concurrency settings. The Qwen4-35B-A3B B-Line INT4 and DFlash2 download is separate and totals about 45.32 GB.
 
-Available concurrency levels depend on the model and device. Supported Strata configurations on AMD HIP allow up to 8 requests, B-Line up to 4 with standard decoding and 1 with DFlash2. Accepting simultaneous requests does not guarantee parallel decoding.
+Available concurrency levels depend on the model and device. Supported Strata configurations on AMD HIP allow up to 8 requests. ModelBeans 0.2.4 offers up to 4 concurrent requests for B-Line with standard decoding and a single slot with DFlash2. Accepting simultaneous requests does not guarantee parallel decoding.
 
 For SSH and headless Linux sessions, the account running the service needs read and write access to the appropriate `/dev/dri/renderD*` device. An SSH session may lack the device permissions granted to a local desktop session, causing B-Line device detection or the memory estimate to fail. Retry after signing in locally, or ask your administrator to grant the service account GPU access.
 

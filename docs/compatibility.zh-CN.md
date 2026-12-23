@@ -4,7 +4,7 @@ Windows x64 安装包和 Linux x86_64 的 DEB、AppImage 均含 RuntimeShare 0.2
 
 Windows 上 B-Line 依赖 Intel 显卡驱动提供的系统 Level Zero 加载器。从旧版升级时，请选择升级/替换现有运行时，旧服务可能不支持新的并发设置。Qwen4-35B-A3B B-Line INT4 与 DFlash2 单独下载，合计约 45.32 GB。
 
-并发测试按模型和设备提供可用档位。支持的 Strata（AMD HIP）配置最多 8 路。B-Line 普通解码最多 4 路，DFlash2 为单路。能同时接收请求不代表模型会并行解码。
+并发测试按模型和设备提供可用档位。支持的 Strata（AMD HIP）配置最多 8 路。在 ModelBeans 0.2.4 中，B-Line 普通解码最高可选 4 路，启用 DFlash2 时暂只开放单路。能同时接收请求不代表模型会并行解码。
 
 Linux 上通过 SSH 或无桌面服务运行时，请确认启动服务的账号有权读写对应的 `/dev/dri/renderD*` 设备。仅登录 SSH 时，账号可能没有图形桌面会话授予的设备权限，导致 B-Line 探测失败或无法取得内存计划。请在本机桌面登录后重试，或让管理员为服务账号配置 GPU 访问权限。
 

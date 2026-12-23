@@ -4,7 +4,7 @@
 
 [Windows x64](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-win-x64.exe) · [Linux DEB](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-linux-amd64.deb) · [Linux AppImage](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-linux-x86_64.AppImage) · [许可与商用咨询](LICENSING.md)
 
-**从旧版升级：** 如提示替换 Beans Runtime，请选择「是：升级/替换」，以启用新的并发设置。[升级与三源下载说明](docs/getting-started.zh-CN.md#从-windows-022-升级并下载-b-line-模型)
+**从旧版升级：** 如提示替换 RuntimeShare，请选择「是：升级/替换」，以启用新的并发设置。[升级与三源下载说明](docs/getting-started.zh-CN.md#从-windows-022-升级并下载-b-line-模型)
 
 **在自己的电脑上运行 AI，也让常用工具用上它。**
 

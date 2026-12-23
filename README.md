@@ -4,7 +4,7 @@
 
 [Windows x64](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-win-x64.exe) · [Linux DEB](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-linux-amd64.deb) · [Linux AppImage](https://github.com/modelbeans/modelbeans-releases/releases/download/v0.2.4/ModelBeans-0.2.4-linux-x86_64.AppImage) · [Licensing](LICENSING.md)
 
-**Upgrading?** When prompted, choose Yes to replace Beans Runtime and enable the new concurrency settings. [Upgrade and download instructions](docs/getting-started.md#upgrading-from-windows-022-and-downloading-the-b-line-model)
+**Upgrading?** When prompted, choose Yes to replace RuntimeShare and enable the new concurrency settings. [Upgrade and download instructions](docs/getting-started.md#upgrading-from-windows-022-and-downloading-the-b-line-model)
 
 **Run AI on your PC. Connect it to your tools.**
 

@@ -16,7 +16,7 @@ Model file size is only part of the memory requirement. Context caches, the runt
 
 ## Upgrading from Windows 0.2.2 and downloading the B-Line model
 
-1. Save your work and exit ModelBeans. Install 0.2.4 and select **Yes (upgrade/replace)** when prompted to replace Beans Runtime. Choosing to keep the existing runtime leaves the old version in use.
+1. Save your work and exit ModelBeans. Install 0.2.4 and select **Yes (upgrade/replace)** when prompted to replace RuntimeShare. Choosing to keep the existing runtime leaves the old version in use.
 2. Under **Settings → About**, check that `beansd` reports 0.2.4. Check B-Line under **Inference Runtimes**. B-Line uses the system Level Zero loader supplied by the Intel graphics driver. If unavailable, check that driver instead of copying `ze_loader.dll` manually.
 3. Select **Qwen4-35B-A3B B-Line INT4** in the recommended models, filter online search by B-Line and search for `qwen4-35b`, or paste the [ModelScope repository link](https://www.modelscope.cn/models/beansai/Qwen4-35B-A3B-B-Line-int4). On unsupported hardware, expand the unavailable results to inspect the card.
 4. The checkpoint and DFlash2 draft include 59 files totaling about 45.32 GB (42.21 GiB). Leave room for the app and temporary data. One install selects automatically from ModelScope, Hugging Face and HF-Mirror. Do not download individual shards or install three copies. Use **Retry** in Downloads to reuse matching files and partial downloads from 0.2.2.

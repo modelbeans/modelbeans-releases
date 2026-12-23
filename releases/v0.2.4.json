@@ -1,0 +1,92 @@
+{
+  "schema": "modelbeans.public-release/v1",
+  "version": "0.2.4",
+  "tag": "v0.2.4",
+  "channel": "stable",
+  "platforms": [
+    "Windows x64",
+    "Linux x86_64 (Ubuntu 26.04.1)"
+  ],
+  "application": {
+    "desktop_version": "0.2.4",
+    "source_commit": "90f7973e2775ca01a78db074710dd559e8c16a1a",
+    "source_dirty": false,
+    "service_source_sha256": {
+      "windows": "2c2717791577f641e343531fb11db3d170f32c1a7d75faa7a420fa54f612973d",
+      "linux": "2c2717791577f641e343531fb11db3d170f32c1a7d75faa7a420fa54f612973d"
+    },
+    "builds": {
+      "windows": {
+        "source_commit": "90f7973e2775ca01a78db074710dd559e8c16a1a",
+        "source_dirty": false,
+        "shared_source_sha256": "2c2717791577f641e343531fb11db3d170f32c1a7d75faa7a420fa54f612973d"
+      },
+      "linux": {
+        "source_commit": "90f7973e2775ca01a78db074710dd559e8c16a1a",
+        "source_dirty": false,
+        "shared_source_sha256": "2c2717791577f641e343531fb11db3d170f32c1a7d75faa7a420fa54f612973d"
+      }
+    }
+  },
+  "runtimeshare_included": true,
+  "runtimeshare_version": "0.2.4",
+  "runtimeshare_commit": "b3c57bda09a218b3d0b4c578b6b697f7b9b4634f",
+  "runtimeshare_dirty": false,
+  "sdk_commit": "5db954a5e354efe17c6cce0ed9e78973d9f68ce4",
+  "license": {
+    "first_party": "ModelBeans and RuntimeShare Noncommercial License 1.0",
+    "terms_sha256": "cb7db11ae7d71149f40a645129a61e15a4b18b3f735c5effffa97eef63566d87",
+    "commercial_use": "Prior consultation and express written permission required.",
+    "third_party": "SDK, third-party components and models keep their own licenses."
+  },
+  "build": "Application and runtime built from clean revisions; pinned native dependencies retained. The public distribution tag identifies documentation, not implementation sources.",
+  "model_download": {
+    "included": false,
+    "variant": "qwen4-35b-a3b-bline-int4",
+    "files": 59,
+    "bytes": 45322484043,
+    "sources": [
+      "ModelScope",
+      "Hugging Face",
+      "HF-Mirror"
+    ],
+    "modelscope_repo": "beansai/Qwen4-35B-A3B-B-Line-int4",
+    "modelscope_revision": "5c5d31cdf3f4f664e41c6e67b7afa2f3e0053c08",
+    "hf_repo": "nxtlvltech/Qwen4-35B-A3B-B-Line-int4",
+    "hf_revision": "d22d73d8e36bb86eaa60c696c576925df694e557",
+    "draft_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "draft_modelscope_revision": "a8af1e1f097223bbf02d3153d1921ff43463fc82",
+    "draft_hf_revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+  },
+  "signatures": {
+    "windows": "NotSigned",
+    "linux": "Unsigned Debian package and AppImage"
+  },
+  "artifacts": [
+    {
+      "name": "ModelBeans-0.2.4-win-x64.exe",
+      "size": 987125446,
+      "sha256": "3a5fe0ed7b8095b518e2d02b8bb3336d6cd3ad1ba162268d473305aaacb537f7"
+    },
+    {
+      "name": "ModelBeans-0.2.4-linux-amd64.deb",
+      "size": 1290533924,
+      "sha256": "c2f16ab5ae35fd215ef193d23c3e20cdccd667cebceec13ec7df1cd1a497cf16"
+    },
+    {
+      "name": "ModelBeans-0.2.4-linux-x86_64.AppImage",
+      "size": 1192252819,
+      "sha256": "21a073a0b12e5712e5910e2d270640a99be98b13fb0d88caab71988409a35907"
+    },
+    {
+      "name": "ModelBeans-0.2.4-licenses.zip",
+      "size": 7284738,
+      "sha256": "8b9c6834b9da21f30418b26414f6de8a0ed83b28362c845907ced6eb05c2a231"
+    }
+  ],
+  "limitations": [
+    "Windows B-Line requires the Intel graphics driver and system Level Zero loader. Upgrade the shared runtime when prompted to use the new concurrency settings.",
+    "The Linux packages were checked on Ubuntu 26.04.1 x86_64. Bundled components reference glibc 2.43; compatibility with older distributions has not been verified.",
+    "Available concurrency levels depend on model, runtime and hardware. Supported AMD HIP Strata configurations allow up to 8 requests. B-Line allows up to 4 with standard decoding and 1 with DFlash2."
+  ]
+}

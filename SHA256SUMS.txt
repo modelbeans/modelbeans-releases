@@ -1,2 +1,8 @@
-eac7b3ea2626ab7d674cf0888d64e56ddaf1fafa153a7278ecdf7f303fc57335  ModelBeans-0.1.99-win-x64.exe
-d8a4144774eace8d9f73c01cffed9a6c7835523b714795a29cf3d1d209d339ee  ModelBeans-0.1.99-licenses.zip
+3a5fe0ed7b8095b518e2d02b8bb3336d6cd3ad1ba162268d473305aaacb537f7  ModelBeans-0.2.4-win-x64.exe
+c2f16ab5ae35fd215ef193d23c3e20cdccd667cebceec13ec7df1cd1a497cf16  ModelBeans-0.2.4-linux-amd64.deb
+21a073a0b12e5712e5910e2d270640a99be98b13fb0d88caab71988409a35907  ModelBeans-0.2.4-linux-x86_64.AppImage
+8b9c6834b9da21f30418b26414f6de8a0ed83b28362c845907ced6eb05c2a231  ModelBeans-0.2.4-licenses.zip
+d5c606bc76267b5c04a0e4d7cd8b56b5a22d93e3fc386f167ddfa135b10e9e5d  release-manifest.json
+57f46f9f664a9d49ffb6afe9b219305e0aadd75c637e8ba2c09e1365111e7153  ModelBeans-0.2.4-win-x64.exe.sha256
+2ae883b1d7756fa3f7de271945139f6f06202e146e07591817e0c63dc27d156a  ModelBeans-0.2.4-linux-amd64.deb.sha256
+ed1524e09f69e30c53bf86e727965dcd25336deb738f88c4661d039d0dd63b2c  ModelBeans-0.2.4-linux-x86_64.AppImage.sha256

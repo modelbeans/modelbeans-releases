@@ -2,7 +2,7 @@
 
 [返回项目介绍](../README.zh-CN.md) · [English](getting-started.md)
 
-本指南面向 Windows x64 0.2.3。从 [Release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.3) 的 Assets 获取安装包，先阅读[兼容范围与已知限制](compatibility.zh-CN.md)。模型另行下载。
+本指南面向 Windows x64 0.2.4。从 [Release](https://github.com/modelbeans/modelbeans-releases/releases/tag/v0.2.4) 的 Assets 获取安装包，先阅读[兼容范围与已知限制](compatibility.zh-CN.md)。模型另行下载。
 
 ## 跑通第一个模型
 
@@ -16,8 +16,8 @@
 
 ## 从 Windows 0.2.2 升级并下载 B-Line 模型
 
-1. 保存工作并退出 ModelBeans。安装 0.2.3，在询问是否替换 Beans Runtime 时选择「是：升级/替换」。选择保留会继续使用旧的运行时。
-2. 在「设置 → 关于」确认 `beansd` 为 0.2.3，再到「推理运行时」检查 B-Line 状态。B-Line 使用 Intel 显卡驱动自带的 Level Zero 加载器。若仍不可用，请检查 Intel 显卡驱动，不要自行复制 `ze_loader.dll`。
+1. 保存工作并退出 ModelBeans。安装 0.2.4，在询问是否替换 Beans Runtime 时选择「是：升级/替换」。选择保留会继续使用旧的运行时。
+2. 在「设置 → 关于」确认 `beansd` 为 0.2.4，再到「推理运行时」检查 B-Line 状态。B-Line 使用 Intel 显卡驱动自带的 Level Zero 加载器。若仍不可用，请检查 Intel 显卡驱动，不要自行复制 `ze_loader.dll`。
 3. 打开模型市场，在推荐模型中选择 **Qwen4-35B-A3B B-Line INT4**。也可以在在线搜索中选择 B-Line 并搜索 `qwen4-35b`，或粘贴 [ModelScope 仓库链接](https://www.modelscope.cn/models/beansai/Qwen4-35B-A3B-B-Line-int4)。不匹配的硬件可在「本机暂不支持」里查看。
 4. 主模型与 DFlash2 共 59 个文件，约 45.32 GB（42.21 GiB），请另留运行和下载所需空间。软件在 ModelScope、Hugging Face、HF-Mirror 间自动选源。无需逐个下载分片，也无需分别安装三个版本。0.2.2 遗留的失败任务可在「下载」中重试，内容匹配的已下载文件和分片可复用。
 5. 适用于兼容的 Intel GPU。32 GB 机器建议先用普通解码和较短上下文，再按可用内存启用推测解码。模型许可和[软件商用授权](../LICENSING.md)分别适用。
@@ -88,5 +88,5 @@ $reply.choices[0].message.content
 下载 EXE 及同名 `.sha256` 文件，运行以下命令并逐字比较哈希。GitHub 的 Source code ZIP 不是安装包。
 
 ```powershell
-Get-FileHash .\ModelBeans-0.2.3-win-x64.exe -Algorithm SHA256
+Get-FileHash .\ModelBeans-0.2.4-win-x64.exe -Algorithm SHA256
 ```

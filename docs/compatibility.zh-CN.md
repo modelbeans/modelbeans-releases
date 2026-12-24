@@ -1,10 +1,14 @@
-# 0.2.3 兼容范围与已知限制
+# 0.2.4 兼容范围与已知限制
 
-Windows x64 安装包和 Linux x86_64 的 DEB、AppImage 均含 RuntimeShare 0.2.3。Linux 构建环境为 Ubuntu 26.04.1，部分组件需要 glibc 2.43，旧发行版兼容性未验证。
+Windows x64 安装包和 Linux x86_64 的 DEB、AppImage 均含 RuntimeShare 0.2.4。Linux 构建环境为 Ubuntu 26.04.1，部分组件需要 glibc 2.43，旧发行版兼容性未验证。
 
-Windows 上 B-Line 依赖 Intel 显卡驱动提供的系统 Level Zero 加载器。从 0.2.2 升级时，请在安装器中选择升级/替换现有运行时。选用旧服务可能保留原问题。Qwen4-35B-A3B B-Line INT4 与 DFlash2 单独下载，合计约 45.32 GB。
+Windows 上 B-Line 依赖 Intel 显卡驱动提供的系统 Level Zero 加载器。从旧版升级时，请选择升级/替换现有运行时，旧服务可能不支持新的并发设置。Qwen4-35B-A3B B-Line INT4 与 DFlash2 单独下载，合计约 45.32 GB。
 
-## 历史资料：0.1.97 预览版（不代表 0.2.3 组件版本）
+可选并发数取决于模型、设备和可用内存。Strata 在适配的 AMD HIP 设备上最高支持 8 路；B-Line 加载 Qwen4-35B-A3B INT4 时，普通解码和 DFlash2 均支持最高 4 路。输入较长时，部分请求可能排队。可通过并发性能测试查看实际同时生成内容的请求数。
+
+Linux 上通过 SSH 或无桌面服务运行时，请确认启动服务的账号有权读写对应的 `/dev/dri/renderD*` 设备。仅登录 SSH 时，账号可能没有图形桌面会话授予的设备权限，导致 B-Line 探测失败或无法取得内存计划。请在本机桌面登录后重试，或让管理员为服务账号配置 GPU 访问权限。
+
+## 历史资料：0.1.97 预览版（不代表 0.2.4 组件版本）
 
 [English](compatibility.md) · [快速上手](getting-started.zh-CN.md)
 

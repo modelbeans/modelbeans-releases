@@ -1,0 +1,107 @@
+{
+  "schema": "modelbeans.public-release/v1",
+  "version": "0.2.4",
+  "tag": "v0.2.4",
+  "channel": "stable",
+  "platforms": [
+    "Windows x64",
+    "Linux x86_64 (Ubuntu 26.04.1)"
+  ],
+  "application": {
+    "desktop_version": "0.2.4",
+    "source_commit": "f7cfec69823a4d6a88e67a62fc9ad5b6f3ef9a05",
+    "source_dirty": true,
+    "service_source_sha256": {
+      "windows": "57c921211be7233e19fd7162f8990759db806431bf61c4e4f06001a4edc168f5",
+      "linux": "57c921211be7233e19fd7162f8990759db806431bf61c4e4f06001a4edc168f5"
+    },
+    "builds": {
+      "windows": {
+        "source_commit": "f7cfec69823a4d6a88e67a62fc9ad5b6f3ef9a05",
+        "source_dirty": true,
+        "shared_source_sha256": "57c921211be7233e19fd7162f8990759db806431bf61c4e4f06001a4edc168f5"
+      },
+      "linux": {
+        "source_commit": "f7cfec69823a4d6a88e67a62fc9ad5b6f3ef9a05",
+        "source_dirty": true,
+        "shared_source_sha256": "57c921211be7233e19fd7162f8990759db806431bf61c4e4f06001a4edc168f5"
+      }
+    },
+    "source_tree": "6d7ed192a05b249ddf74e73cad41c086664d51b7"
+  },
+  "runtimeshare_included": true,
+  "runtimeshare_version": "0.2.4",
+  "runtimeshare_commit": "fed078ebc3fdabb8f3f2f1226e319ce3803d55cf",
+  "runtimeshare_dirty": true,
+  "sdk_commit": "29b470412b51370c14ca9e07f44a204db0623d8e",
+  "license": {
+    "first_party": "ModelBeans and RuntimeShare Noncommercial License 1.0",
+    "terms_sha256": "cb7db11ae7d71149f40a645129a61e15a4b18b3f735c5effffa97eef63566d87",
+    "commercial_use": "Prior consultation and express written permission required.",
+    "third_party": "SDK, third-party components and models keep their own licenses."
+  },
+  "build": "Application and RuntimeShare include local changes on top of the listed base commits. Tree IDs identify the source snapshots. The distribution tag covers public documentation only.",
+  "model_download": {
+    "included": false,
+    "variant": "qwen4-35b-a3b-bline-int4",
+    "files": 59,
+    "bytes": 45322484043,
+    "sources": [
+      "ModelScope",
+      "Hugging Face",
+      "HF-Mirror"
+    ],
+    "modelscope_repo": "beansai/Qwen4-35B-A3B-B-Line-int4",
+    "modelscope_revision": "5c5d31cdf3f4f664e41c6e67b7afa2f3e0053c08",
+    "hf_repo": "nxtlvltech/Qwen4-35B-A3B-B-Line-int4",
+    "hf_revision": "d22d73d8e36bb86eaa60c696c576925df694e557",
+    "draft_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "draft_modelscope_revision": "a8af1e1f097223bbf02d3153d1921ff43463fc82",
+    "draft_hf_revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+  },
+  "signatures": {
+    "windows": "NotSigned",
+    "linux": "Unsigned Debian package and AppImage"
+  },
+  "artifacts": [
+    {
+      "name": "ModelBeans-0.2.4-win-x64.exe",
+      "size": 987136072,
+      "sha256": "703a20e3b2950033eb186fdd1c1498bce7257a72a1ae6188b18d1446789c2dc0"
+    },
+    {
+      "name": "ModelBeans-0.2.4-linux-amd64.deb",
+      "size": 1303008864,
+      "sha256": "a0acf50f3e754c115355efc87be4d1b3e532e7c9861373bde008cdc7eee52ca1"
+    },
+    {
+      "name": "ModelBeans-0.2.4-linux-x86_64.AppImage",
+      "size": 1200513330,
+      "sha256": "75f1e780f201a15620f8ce2efdcf5cb99a9320f1df26ebb83cd754367c67ce72"
+    },
+    {
+      "name": "ModelBeans-0.2.4-licenses.zip",
+      "size": 7292265,
+      "sha256": "77697a0601233fd6dbbd37be5a79ff61e644b883b0ec1b29294a98d946f80b3e"
+    }
+  ],
+  "limitations": [
+    "Windows B-Line uses the Level Zero loader supplied by the Intel graphics driver. Replace RuntimeShare when prompted, including when upgrading an earlier 0.2.4 build.",
+    "The Linux packages were checked on Ubuntu 26.04.1 x86_64. Bundled components reference glibc 2.43; compatibility with older distributions has not been verified.",
+    "Supported Strata configurations on AMD HIP allow up to 8 requests. B-Line with Qwen4-35B-A3B INT4 allows up to 4, with or without DFlash2. Actual overlap depends on the device, available memory and workload. Linux performance does not establish Windows performance."
+  ],
+  "runtimeshare_tree": "91f3bcb0b55dced215159537d64903108a297dc4",
+  "bline": {
+    "windows": {
+      "worker_sha256": "ca511498686d43d7f2522169363ce8842bf5c55e409d3f67cc20b9be6877e9ef",
+      "server_sha256": "931bcc3d00005034eb05b421acfae76c314fe53e09a97bf14341344a9ae997d6",
+      "native_revision": "8f4eb5b8356d2d432a1cf3bcc8cd0bc75849b765"
+    },
+    "linux": {
+      "worker_sha256": "ac062f4385fe55c79156ae1dc323e3684fbbd69a236c3309010b90f4b35a4314",
+      "server_sha256": "ce96ce630205a5a0b6be695d880bc3c83ea9b5337d3ef9c92a220f9996c2d868",
+      "native_revision": "6325dd2d603293c9de4b4dcf9934f8869b109269",
+      "ptl_patch_sha256": "83e1db05a47c04dfe183f9dc5ce6679ad7de02ec7478425adcccf4b43693b62d"
+    }
+  }
+}

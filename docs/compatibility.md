@@ -1,6 +1,8 @@
-# 0.2.4 compatibility and known limitations
+# 0.2.5 compatibility and known limitations
 
-Windows x64, Linux x86_64 DEB and AppImage include RuntimeShare 0.2.4. Linux builds use Ubuntu 26.04.1. Some components require glibc 2.43; older distributions are unverified.
+Windows x64, Linux x86_64 DEB and AppImage include RuntimeShare 0.2.5. Linux builds use Ubuntu 26.04.1. Some components require glibc 2.43; older distributions are unverified.
+
+Qwen-Image-2.1 Turbo INT8 for OpenVINO was tested on a Windows PC with 32 GB of RAM and Intel Arc B390 graphics. Available memory and drivers affect compatibility. Halogen dependencies are installed on demand on supported AMD devices.
 
 On Windows, B-Line uses the system Level Zero loader provided by the Intel graphics driver. When upgrading, replace the existing runtime. Older services may not support the new concurrency settings. The Qwen4-35B-A3B B-Line INT4 and DFlash2 download is separate and totals about 45.32 GB.
 
@@ -8,7 +10,7 @@ Available concurrency levels depend on the model, device and available memory. S
 
 For SSH and headless Linux sessions, the account running the service needs read and write access to the appropriate `/dev/dri/renderD*` device. An SSH session may lack the device permissions granted to a local desktop session, causing B-Line device detection or the memory estimate to fail. Retry after signing in locally, or ask your administrator to grant the service account GPU access.
 
-## Historical notes: 0.1.97 preview (not the 0.2.4 component list)
+## Historical notes: 0.1.97 preview (not the 0.2.5 component list)
 
 [简体中文](compatibility.zh-CN.md) · [Getting started](getting-started.md)
 

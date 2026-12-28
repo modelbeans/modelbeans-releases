@@ -1,0 +1,114 @@
+{
+  "schema": "modelbeans.public-release/v1",
+  "version": "0.2.5",
+  "tag": "v0.2.5",
+  "channel": "stable",
+  "platforms": [
+    "Windows x64",
+    "Linux x86_64 (Ubuntu 26.04.1)"
+  ],
+  "application": {
+    "desktop_version": "0.2.5",
+    "source_commit": "c26cea0e8b522dfd75793803891a699beb56f7f7",
+    "source_dirty": false,
+    "service_source_sha256": {
+      "windows": "5959e2017bc6e7ef9d6dfd17641607b306bd2f2252a21da008ee0a055df95fdc",
+      "linux": "5959e2017bc6e7ef9d6dfd17641607b306bd2f2252a21da008ee0a055df95fdc"
+    },
+    "builds": {
+      "windows": {
+        "source_commit": "c26cea0e8b522dfd75793803891a699beb56f7f7",
+        "source_dirty": false,
+        "shared_source_sha256": "5959e2017bc6e7ef9d6dfd17641607b306bd2f2252a21da008ee0a055df95fdc"
+      },
+      "linux": {
+        "source_commit": "c26cea0e8b522dfd75793803891a699beb56f7f7",
+        "source_dirty": false,
+        "shared_source_sha256": "5959e2017bc6e7ef9d6dfd17641607b306bd2f2252a21da008ee0a055df95fdc"
+      }
+    },
+    "source_tree": "5eb17867208adbc4b0a3f15e4ee74ce93e52c9be"
+  },
+  "runtimeshare_included": true,
+  "runtimeshare_version": "0.2.5",
+  "runtimeshare_commit": "477315467dc46844d71a49be032a7d367d591dba",
+  "runtimeshare_tree": "8882816ec79e18a51060bb5b8040667e5b249ab3",
+  "runtimeshare_builds": {
+    "windows": {
+      "build_base": "542b569d16565f85c5e5816c7e3c7c693b4743fc",
+      "build_base_modified": true,
+      "source_tree": "8882816ec79e18a51060bb5b8040667e5b249ab3",
+      "daemon_sha256": "5ee5b8aacc3698f3e589439501938195bfc1c5416f4da45dafa497670695c0eb"
+    },
+    "linux": {
+      "build_base": "477315467dc46844d71a49be032a7d367d591dba",
+      "build_base_modified": false,
+      "source_tree": "8882816ec79e18a51060bb5b8040667e5b249ab3",
+      "daemon_sha256": "b2b9104f4f4890bfd2ff9a9e39fb2eff29781def9eeaeb0f8dfb20d77f5fd604"
+    }
+  },
+  "sdk_commit": "74bd690416865fecec00c224141fc2886673a4e7",
+  "license": {
+    "first_party": "ModelBeans and RuntimeShare Noncommercial License 1.0",
+    "terms_sha256": "cb7db11ae7d71149f40a645129a61e15a4b18b3f735c5effffa97eef63566d87",
+    "commercial_use": "Prior consultation and express written permission required.",
+    "third_party": "SDK, third-party components and models keep their own licenses."
+  },
+  "signatures": {
+    "windows": "NotSigned",
+    "linux": "Unsigned Debian package and AppImage"
+  },
+  "build": "The tag identifies public distribution materials. Both RuntimeShare trees match the listed revision; Windows was staged from a modified earlier base. Model weights are separate.",
+  "model_download": {
+    "included": false
+  },
+  "bline": {
+    "windows": {
+      "worker_sha256": "ca511498686d43d7f2522169363ce8842bf5c55e409d3f67cc20b9be6877e9ef",
+      "server_sha256": "931bcc3d00005034eb05b421acfae76c314fe53e09a97bf14341344a9ae997d6",
+      "native_revision": "8f4eb5b8356d2d432a1cf3bcc8cd0bc75849b765"
+    },
+    "linux": {
+      "worker_sha256": "f316c69a2e42e9a987c398f22f97f445e7a9ed276fe79a0fb0cdf2ce1771c1b0",
+      "server_sha256": "ce96ce630205a5a0b6be695d880bc3c83ea9b5337d3ef9c92a220f9996c2d868",
+      "native_revision": "6325dd2d603293c9de4b4dcf9934f8869b109269",
+      "ptl_patch_sha256": "83e1db05a47c04dfe183f9dc5ce6679ad7de02ec7478425adcccf4b43693b62d"
+    }
+  },
+  "halogen": {
+    "windows": {
+      "worker_sha256": "68967924bdf3483f301dbe7e3b9e65d6fa4f43156b0b7823202e764e57abcfbd"
+    },
+    "linux": {
+      "worker_sha256": "d943c7b575aeda74bd9e3183b350825c9529872f88cb28f2a1bae7436e53436a"
+    }
+  },
+  "limitations": [
+    "Use the updated RuntimeShare when prompted. Windows B-Line uses the Level Zero loader from the Intel graphics driver.",
+    "Qwen-Image-2.1 Turbo INT8 for OpenVINO was tested on a 32 GB Windows PC with Intel Arc B390. Available memory, GPU and drivers matter.",
+    "Halogen runtime dependencies are installed on demand on supported AMD systems.",
+    "Linux packages target Ubuntu 26.04.1 x86_64. Older distributions are unverified."
+  ],
+  "artifacts": [
+    {
+      "name": "ModelBeans-0.2.5-win-x64.exe",
+      "size": 992476489,
+      "sha256": "6b662d9f8c825ff8f8a76bd5aaee4be621a9cd739645d1a102858b145c7a1fa9"
+    },
+    {
+      "name": "ModelBeans-0.2.5-linux-amd64.deb",
+      "size": 1274125440,
+      "sha256": "fe7e90f9df3d8f1a0987328ca1f2a16c72551c957d76fc64e15928206f300f08"
+    },
+    {
+      "name": "ModelBeans-0.2.5-linux-x86_64.AppImage",
+      "size": 1203176799,
+      "sha256": "e301c56e041643d9cc593f541c4856121295c59c726cf19900f5c4a99ff389cb"
+    },
+    {
+      "name": "ModelBeans-0.2.5-licenses.zip",
+      "size": 7353026,
+      "sha256": "084087ae94208a588209b5336443730865563b7e06d9861d8df61dcf78b833fb"
+    }
+  ]
+}
